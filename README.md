@@ -1,6 +1,6 @@
 # 氣球樂園 · Parque dos Balões
 
-A free, single-page toddler game. Pop balloons to learn **numbers** and **shapes**.
+A free, single-page toddler game. Catch balloons as they float up, then pop them to learn **numbers** and **shapes**.
 
 Spoken in Hong Kong / Macau Cantonese and European Portuguese.
 
